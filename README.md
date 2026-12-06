@@ -1,8 +1,6 @@
 # Brownian-Motion TRNG
 
 **True Randomness Powered by Physical Entropy**
----
-PROJECT IS NOT COMPLETED
 --- 
 ## Overview
 
